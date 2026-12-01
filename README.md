@@ -1,4 +1,4 @@
 # 4AHITS-Denis-Velic
 
-JoJo SYTB Berichte und sowos
+JoJo Berichte und sowos
 
